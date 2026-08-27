@@ -1,0 +1,184 @@
+﻿<Window x:Class="MiniZip.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MiniZip Settings"
+        Width="950"
+        Height="620"
+        MinWidth="800"
+        MinHeight="500"
+        WindowStartupLocation="CenterOwner"
+        Background="#F5F7FA">
+
+    <Grid>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="235"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- SIDEBAR -->
+        <Border Grid.Column="0"
+                Background="White"
+                BorderBrush="#E5E7EB"
+                BorderThickness="0,0,1,0">
+
+            <StackPanel Margin="15">
+
+                <TextBlock Text="Settings"
+                           FontSize="26"
+                           FontWeight="Bold"
+                           Foreground="#111827"
+                           Margin="10,10,10,3"/>
+
+                <TextBlock Text="MiniZip preferences"
+                           FontSize="12"
+                           Foreground="#6B7280"
+                           Margin="10,0,10,25"/>
+
+                <Button Content="⚙  General"
+                        Height="45"
+                        HorizontalContentAlignment="Left"
+                        Padding="15,0"
+                        Click="General_Click"/>
+
+                <Button Content="📦  Archives"
+                        Height="45"
+                        HorizontalContentAlignment="Left"
+                        Padding="15,0"
+                        Click="Archives_Click"/>
+
+                <Button Content="📂  Extraction"
+                        Height="45"
+                        HorizontalContentAlignment="Left"
+                        Padding="15,0"
+                        Click="Extraction_Click"/>
+
+                <Button Content="🖱  Windows Explorer"
+                        Height="45"
+                        HorizontalContentAlignment="Left"
+                        Padding="15,0"
+                        Click="Explorer_Click"/>
+
+                <Button Content="🎨  Appearance"
+                        Height="45"
+                        HorizontalContentAlignment="Left"
+                        Padding="15,0"
+                        Click="Appearance_Click"/>
+
+                <Button Content="🔒  Security"
+                        Height="45"
+                        HorizontalContentAlignment="Left"
+                        Padding="15,0"
+                        Click="Security_Click"/>
+
+            </StackPanel>
+        </Border>
+
+        <!-- CONTENT -->
+        <Grid Grid.Column="1"
+              Margin="35">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <StackPanel>
+
+                <TextBlock x:Name="PageTitle"
+                           Text="General"
+                           FontSize="30"
+                           FontWeight="Bold"
+                           Foreground="#111827"/>
+
+                <TextBlock x:Name="PageDescription"
+                           Text="General MiniZip preferences."
+                           Foreground="#6B7280"
+                           Margin="0,5,0,25"/>
+
+            </StackPanel>
+
+            <ScrollViewer Grid.Row="1">
+
+                <StackPanel x:Name="SettingsContent">
+
+                    <!-- GENERAL -->
+
+                    <Border Background="White"
+                            CornerRadius="12"
+                            BorderBrush="#E5E7EB"
+                            BorderThickness="1"
+                            Padding="20"
+                            Margin="0,0,0,15">
+
+                        <StackPanel>
+
+                            <TextBlock Text="Startup"
+                                       FontSize="18"
+                                       FontWeight="SemiBold"/>
+
+                            <CheckBox x:Name="StartWithWindows"
+                                      Content="Start MiniZip with Windows"
+                                      Margin="0,15,0,10"/>
+
+                            <CheckBox x:Name="CheckUpdates"
+                                      Content="Check for updates automatically"/>
+
+                        </StackPanel>
+
+                    </Border>
+
+                    <Border Background="White"
+                            CornerRadius="12"
+                            BorderBrush="#E5E7EB"
+                            BorderThickness="1"
+                            Padding="20">
+
+                        <StackPanel>
+
+                            <TextBlock Text="General behavior"
+                                       FontSize="18"
+                                       FontWeight="SemiBold"/>
+
+                            <CheckBox x:Name="RememberFolder"
+                                      Content="Remember the last used folder"
+                                      Margin="0,15,0,10"/>
+
+                            <CheckBox x:Name="Notifications"
+                                      Content="Show notifications after operations"/>
+
+                        </StackPanel>
+
+                    </Border>
+
+                </StackPanel>
+
+            </ScrollViewer>
+
+            <StackPanel Grid.Row="2"
+                        Orientation="Horizontal"
+                        HorizontalAlignment="Right"
+                        Margin="0,20,0,0">
+
+                <Button Content="Cancel"
+                        Width="100"
+                        Height="40"
+                        Margin="0,0,10,0"
+                        Click="Cancel_Click"/>
+
+                <Button Content="Save"
+                        Width="110"
+                        Height="40"
+                        Background="#2563EB"
+                        Foreground="White"
+                        BorderThickness="0"
+                        Click="Save_Click"/>
+
+            </StackPanel>
+
+        </Grid>
+
+    </Grid>
+
+</Window>

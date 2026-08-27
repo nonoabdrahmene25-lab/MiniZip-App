@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "8t6tC3X0YPY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Abdou\\source\\repos\\MiniZip\\MiniZip\\MiniZip.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Abdou\\.nuget\\packages\\microsoft-windowsapicodepack-core\\1.1.5\\microsoft-windowsapicodepack-core.1.1.5.nupkg.sha512",
+    "C:\\Users\\Abdou\\.nuget\\packages\\microsoft-windowsapicodepack-shell\\1.1.5\\microsoft-windowsapicodepack-shell.1.1.5.nupkg.sha512"
+  ],
+  "logs": []
+}
